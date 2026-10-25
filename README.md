@@ -2,7 +2,7 @@
 
 ## Consignes
 
-Écrire une fonction `inverser` qui prend en paramètre un tableau de nombres et retourne un nouveau tableau contenant les éléments du tableau d'origine dans l'ordre inverse.
+Écrivez une fonction `inverser` qui prend en paramètre un tableau de nombres et retourne un nouveau tableau contenant les éléments du tableau d'origine dans l'ordre inverse.
 
 Le tableau d'origine ne doit pas être modifié.
 
